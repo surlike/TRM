@@ -1,8 +1,6 @@
-flask
-gunicorn
+﻿flask
 pypdf
-pymupdf
-pdfplumber
 pandas
 openpyxl
-reportlab
+gunicorn
+PyMuPDF
